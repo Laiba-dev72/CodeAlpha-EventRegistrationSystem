@@ -9,8 +9,8 @@ This project was developed as part of the CodeAlpha Internship Program.
 ## Features
 
 - Register participants for events
-- Store user details permanently using SQLite database
-- View registered participants
+- Store participant details permanently using SQLite database
+- View registered participants through the view page
 - Display registration success message
 - Simple and user-friendly interface
 - Data remains saved after restarting the server
@@ -56,22 +56,11 @@ http://127.0.0.1:5000
 Working Flow
 
 1. User opens the registration page.
-
-
 2. User enters event details.
-
-
 3. Flask processes the submitted data.
-
-
 4. Data is stored in SQLite database.
-
-
 5. Registration success message is displayed.
-
-
 6. Registered participants can be viewed.
-
 
 
 Author
