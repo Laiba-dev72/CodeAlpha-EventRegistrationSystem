@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Event Registration</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Event Registration</h1>
+
+<form method="POST">
+
+<label>Name</label>
+<input type="text" name="name" required>
+
+<label>Email</label>
+<input type="email" name="email" required>
+
+<label>Section</label>
+<input type="text" name="section" required>
+
+<label>Select Event</label>
+
+<select name="event" required>
+
+<option value="">Choose Event</option>
+
+{% for event in events %}
+
+<option value="{{ event[0] }}">
+{{ event[0] }} | {{ event[1] }} | {{ event[2] }} | {{ event[3] }} | {{ event[4] }} | {{ event[5] }}
+</option>
+
+{% endfor %}
+
+</select>
+
+<button type="submit">Register</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>
